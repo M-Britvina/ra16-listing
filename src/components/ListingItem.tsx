@@ -11,7 +11,7 @@ export function ListingItem(props: ListingItemProps) {
                 <h3 className="product-title">{formatTitle(title)}</h3>
                 <div className="price-container">
                     <div className="product-price">{formatPrice(price, currency_code)}</div>
-                    <span className={`stock-badge ${getLevel(quantity)}`}>{quantity}</span>
+                    <span className={`stock-badge ${getLevel(quantity)}`}>{quantity} left</span>
                 </div>
             </div>
         </div>
