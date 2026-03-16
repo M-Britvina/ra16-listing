@@ -1,9 +1,7 @@
 import type { ListingItemProps } from "../domain/ListingItemTypes";
 import "./ListingItem.css";
 
-export function ListingItem(props: ListingItemProps) {
-    const { MainImage, title, currency_code, price, quantity } = props;
-
+export function ListingItem({ MainImage, title, currency_code, price, quantity }: ListingItemProps) {
     return (
         <div className="product-card">
             <img src={MainImage?.url_570xN} alt={title} className="product-image" />
